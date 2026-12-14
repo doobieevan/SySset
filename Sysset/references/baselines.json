@@ -1,0 +1,30 @@
+{
+  "expected_ports": [
+    "22","53","80","135","137","138","139","143","161","162","194","389","443","445",
+    "5985","5986","8080","8443","9389","1025","47001","47002"
+  ],
+  "normal_services": [
+    "windefend","Audiosrv","BDESVC","CertPropSvc","ClipSrv","CryptSvc","DcomLaunch",
+    "Dhcp","Dnscache","EFS","FDResPub","FontCache","FrameServer","gpsvc","hidserv",
+    "Ipx","KeyIso","LanmanServer","LanmanWorkstation","LmHosts","MpsSvc","MSiSCSI",
+    "Nhc","pla","PlugPlay","PolicyAgent","Profsvc","PushToInstall","RasAuto","RpcEptMapper",
+    "SamSs","Schedule","SCPolicySvc","SecureSystem","SEMgr","SensrSvc","SNMPTRAP","SSDPSRV",
+    "SwPrv","SysMain","TapiSvc","TermService","Themes","TrkWks","UsoSvc","W32Time","Wcmsvc",
+    "WdNisSvc","Wdi","WinRM","wsdusbr","WlanSvc","WMPolicySvc","WpdSmusSvc","WudfHost","wuauclt"
+  ],
+  "suspicious_ports": [
+    "4444","5555","6667","7777","2121","27015","27036","5900","3389","6000","6666",
+    "31337","1337","20034","20035","6112","15120","18264","27005","27010","27016",
+    "49152","49153","49154","49155","49156","49157","49158","49159","49160"
+  ],
+  "normal_startup": [
+    "Ollama","GoogleUpdate","Adobe Flash Player Update","Spotify","Discord","Steam",
+    "VLC","OneDrive","NVIDIA Profile Inspector","RealtekCarrierSetup","AMD Software"
+  ],
+  "suspicious_exes": [
+    "cmd.exe","powershell.exe","wscript.exe","cscript.exe","mshta.exe",
+    "regsvr32.exe","rundll32.exe","certutil.exe","js.exe","wscript.exe",
+    "cscript.exe","powershell_ise.exe","hh.exe","control.exe","scrcons.exe",
+    "forfiles.exe","odbcad32.exe","sigcheck.exe","pip.exe","pip3.exe"
+  ]
+}
